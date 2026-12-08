@@ -1,0 +1,7 @@
+node_modules
+.next
+out
+data
+.api_hold
+.env*
+.DS_Store
